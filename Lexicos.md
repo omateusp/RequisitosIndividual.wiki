@@ -54,7 +54,7 @@
 
 **Noção:**
 
-- Sequência de 4 números utilizado para desbloquear o aplicativo.
+- Sequência de 4 números utilizada para desbloquear o aplicativo.
 
 **Classificação:** Objeto.
 
