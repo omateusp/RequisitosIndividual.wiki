@@ -33,7 +33,7 @@
  5.  Se o **usuário** nunca definiu um **Código de acesso** o mesmo é pedido pelo aplicativo;
  6. **Usuário** pode ativar a opção de "Desbloquear com impressão digital";
  7. **Usuário** pode definir um limite de tempo após o qual será solicitado que insira novamente o código de acesso;
- 8. **Usuário** escolhe se a aplicação deve exibir notas no **Widget**;
+ 8. **Usuário** escolhe se a aplicação deve exibir notas no widget;
  9. **Usuário** deseja alterar sua senha;
  10. **Usuário** seleciona "Alterar o bloqueio de senha";
  11. **Usuário** deseja desativar o bloqueio de senha;
@@ -58,8 +58,8 @@
 
 **Contexto:**
 
--   **Situação**  - Usuário deseja gerenciar proteção com senha.
--   **Pré-condição**  - Possuir celular e aplicação instalada.
+-   **Situação**  - Usuário deseja salvar informações de uma página da web como **nota**.
+-   **Pré-condição**  - Possuir conta no app e extensão adicionada ao Google Chrome.
 
 **Atores:**  Usuário.
 
