@@ -147,8 +147,8 @@
 
 - Estar conectado à internet;
 - Possuir aplicação instalada;
-- Possuir conta no Evernote.
-- Possuir **código de acesso** definido
+- Possuir conta no Evernote;
+- Possuir **código de acesso** definido.
 
 **Exceção:** Usuário não definiu uma senha.
 
