@@ -46,7 +46,7 @@
 **Restrição:**
 
 - Estar conectado à internet;
-- Possuir aplicação instalada (funcionando);
+- Possuir aplicação instalada;
 - Possuir conta no Evernote.
 
 **Exceção:** Se o **usuário** nunca definiu um **Código de acesso** o mesmo é definido ao clicar em "Administrar bloqueio de senha".
@@ -78,7 +78,7 @@
 **Restrição:**
 
 - Estar conectado à internet;
-- Possuir aplicação instalada (funcionando);
+- Possuir aplicação instalada;
 - Possuir conta no Evernote.
 - Possuir **código de acesso** definido
 
@@ -113,7 +113,7 @@
 **Restrição:**
 
 - Estar conectado à internet;
-- Possuir aplicação instalada (funcionando);
+- Possuir aplicação instalada;
 - Possuir conta no Evernote.
 - Possuir **código de acesso** definido
 
@@ -146,7 +146,7 @@
 **Restrição:**
 
 - Estar conectado à internet;
-- Possuir aplicação instalada (funcionando);
+- Possuir aplicação instalada;
 - Possuir conta no Evernote.
 - Possuir **código de acesso** definido
 
@@ -180,7 +180,7 @@
 **Restrição:**
 
 - Estar conectado à internet;
-- Possuir aplicação instalada (funcionando);
+- Possuir aplicação instalada;
 - Possuir conta no Evernote.
 - Possuir **código de acesso** definido
 
@@ -213,7 +213,7 @@
 **Restrição:**
 
 - Estar conectado à internet;
-- Possuir aplicação instalada (funcionando);
+- Possuir aplicação instalada;
 - Possuir conta no Evernote.
 - Possuir **código de acesso** definido
 
