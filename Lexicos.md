@@ -33,11 +33,7 @@
 
 **Noção:**
 
--   Ser possuidor da aplicação;
--   Poderá utilizar todos os recursos disponíveis na aplicação;
--   Usuário que compõe a mensagem e encaminha a uma ou mais usuário (receptor);
--   Usuário que recebe a mensagem encaminhada por outro usuário (emissor).
-    
+- Pessoa que está utilizando o aplicativo.
 
 **Classificação:**  Objeto.
 
@@ -47,6 +43,7 @@
 - Usuário deseja proteger conteúdo da aplicação;
 - Usuário abre o Google Chrome e navega até a página da web desejada;
 - Usuário salva a nota.
+- Poderá utilizar todos os recursos disponíveis na aplicação;
 
 **Sinônimos:**  usuários.
 
@@ -85,7 +82,6 @@
 **Noção:**
 
 - Parte de uma página da web que será salva em uma nota;
-- Possui os seguinte formatos: Artigo, Artigo Simplificado, Página inteira, Seleção e Captura de tela.
 
 **Classificação:** Objeto.
 
@@ -93,6 +89,7 @@
 
 - Usuário seleciona um formato de captura;
 - Usuário seleciona em qual caderno deseja salvar a captura.
+- Possui os seguinte formatos: Artigo, Artigo Simplificado, Página inteira, Seleção e Captura de tela.
 
 **Sinônimos:** Capturas.
 
@@ -101,13 +98,13 @@
 **Noção:**
 
 - Classificação de uma nota, facilitando encontrar notas que possuem a mesma etiqueta;
-- Uma forma de dividir suas notas além dos cadernos.
 
 **Classificação:** Objeto.
 
 **Impacto:**
 
 - Usuário pode adicionar etiquetas.
+- Uma forma de dividir suas notas além dos cadernos.
 
 **Sinônimos:** Etiquetas.
 
@@ -116,13 +113,13 @@
 **Noção:**
 
 - Arquivo contendo anotações do usuário, que fica armazenado em nuvem no Evernote;
-- Uma nota pode possuir anexos.
 
 **Classificação:** Objeto.
 
 **Impacto:**
 
 - Usuário escolhe se a aplicação deve exibir notas no widget.
+- Uma nota pode possuir anexos.
 
 **Sinônimos:** notas, anotações.
 
@@ -130,13 +127,13 @@
 
 **Noção:**
 
-- Local onde se encontram as notas do Evernote;
-- Cadernos podem ser utilizados para organizar notas.
+- Agrupador de notas no Evernote;
 
 **Classificação:** Objeto.
 
 **Impacto:**
 
 - Usuário seleciona em qual caderno deseja salvar a captura.
+- Cadernos podem ser utilizados para organizar/separar notas.
 
 **Sinônimos:** cadernos.
