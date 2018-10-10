@@ -1,12 +1,12 @@
-## Use Case
-### Diagramas
-#### Administrar bloqueio de senha
+## Diagramas
+### Administrar bloqueio de senha
 ![Diagrama Administrar Bloqueio de senha](https://i.imgur.com/3llHLE5.png)
-#### Evernote Web Clipper
+### Evernote Web Clipper
 ![enter image description here](https://i.imgur.com/VMCA0sY.png)
-### Especificação de casos de uso
+## Especificação de casos de uso
 
-#### UC01 - Administrar bloqueio de senha
+
+### UC01 - Administrar bloqueio de senha
 **Descrição**
 
 Este caso de uso permite ao usuário acesso às configurações relacionadas ao bloqueio de senha.
@@ -39,7 +39,8 @@ O usuário deverá ter alguma alteração relacionada à senha modificada.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC02 - Informar senha ao aplicativo
+
+### UC02 - Informar senha ao aplicativo
 **Descrição**
 
 Neste caso de uso o usuário informa sua senha ao aplicativo.
@@ -71,7 +72,8 @@ O conteúdo do aplicativo deve ser desbloqueado.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC03 - Verificar senha
+
+### UC03 - Verificar senha
 **Descrição**
 
 Neste caso de uso o aplicativo verifica se a senha é válida.
@@ -105,7 +107,8 @@ Validação da senha.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC04 - Notificar que a senha é inválida ao usuário
+
+### UC04 - Notificar que a senha é inválida ao usuário
 **Descrição**
 
 Neste caso de uso o aplicativo notifica ao usuário que a senha informada é inválida.
@@ -141,7 +144,8 @@ Usuário notificado sobre invalidez da senha.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC05 - Desativar o bloqueio de senha
+
+### UC05 - Desativar o bloqueio de senha
 **Descrição**
 
 Este caso de uso permite ao usuário desativar o bloqueio de senha.
@@ -171,7 +175,8 @@ O usuário deverá ter o bloqueio de senha desativado.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC06 - Alterar a senha de bloqueio
+
+### UC06 - Alterar a senha de bloqueio
 **Descrição**
 
 Este caso de uso permite ao usuário alterar a senha de bloqueio.
@@ -200,7 +205,8 @@ O usuário deverá ter a senha de bloqueio alterada.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC07 - Informar nova senha ao app
+
+### UC07 - Informar nova senha ao app
 **Descrição**
 
 Neste caso de uso o usuário informa sua nova senha ao app.
@@ -231,7 +237,8 @@ O usuário terá sua senha alterada.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC08 - Desbloquear com impressão digital
+
+### UC08 - Desbloquear com impressão digital
 **Descrição**
 
 Este caso de uso permite ao usuário ativar desbloqueio com impressão digital.
@@ -261,7 +268,8 @@ O usuário poderá desbloquear o app com a impressão digital.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC09 - Alterar tempo para que seja informada a senha novamente
+
+### UC09 - Alterar tempo para que seja informada a senha novamente
 **Descrição**
 
 Este caso de uso permite ao usuário decidir o intervalo de tempo para que seja necessário informar a senha novamente.
@@ -290,7 +298,8 @@ Tempo para informar senha novamente alterado.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC10 - Informar tempo limite ao app
+
+### UC10 - Informar tempo limite ao app
 **Descrição**
 
 Neste caso de uso o usuário informa o tempo limite ao app.
@@ -321,7 +330,8 @@ Tempo para informar senha novamente alterado.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC11 - Salvar nota a partir de página da web
+
+### UC11 - Salvar nota a partir de página da web
 **Descrição**
 
 Este caso de uso permite ao usuário salvar uma nota a partir de uma página da web.
@@ -352,7 +362,8 @@ Nota salva a partir de página da web.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC12 - Selecionar formato de captura
+
+### UC12 - Selecionar formato de captura
 **Descrição**
 
 Neste caso de uso o usuário seleciona formato de captura da nota.
@@ -379,7 +390,8 @@ Formato de captura selecionado.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC13 - Adicionar etiquetas
+
+### UC13 - Adicionar etiquetas
 **Descrição**
 
 Este caso de uso permite ao usuário adicionar etiquetas a uma nota salva pelo Evernote web clipper.
@@ -406,7 +418,8 @@ Etiqueta adicionada à nota.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC14 - Adicionar observações
+
+### UC14 - Adicionar observações
 **Descrição**
 
 Este caso de uso permite ao usuário adicionar observações a uma nota salva pelo Evernote web clipper.
@@ -433,7 +446,8 @@ Etiqueta adicionada à nota.
 **FE01 - Conexão com a Internet**  
 Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro.
 
-#### UC15 - Selecionar em qual caderno salvar a nota
+
+### UC15 - Selecionar em qual caderno salvar a nota
 **Descrição**
 
 Neste caso de uso o usuário seleciona em qual caderno deseja salvar a nota.
